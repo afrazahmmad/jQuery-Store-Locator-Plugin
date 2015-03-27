@@ -1,3 +1,4 @@
 .idea/
 node_modules/
 cgi-bin/
+config.bat
